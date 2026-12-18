@@ -15,13 +15,16 @@ body::before{
  background-color: #c10000;
  color: #fff;
  height: 100%;
- width: 50%;
+ width: 80%;
  padding: 10px;
  margin: auto;
  justify-content: center;
+ align-items: center;
+ font-size: 30px;
 }
 .navbar ul{
  display: flex;
+ width: 80%;
 }
 .navbar ul li{
  list-style: none;
@@ -30,6 +33,7 @@ body::before{
 .navbar a{
  color: #fff;
  text-decoration: none;
+ font-size: 30px;
 }
 .navbar a:hover{
  color: #000;
@@ -40,7 +44,7 @@ nav a.active {
 }
 
 .image{
- width: 90%;
+ width: 100%;
  aspect-ratio: 1/1;
  object-position: center;
  object-fit: cover;
@@ -55,4 +59,20 @@ nav a.active {
 }
 .grid img{
  border: 1px solid #000;
+}
+
+@media (max-width: 700px) {
+ .navbar ul {
+  flex-direction: column;
+ }
+ .navbar ul li {
+  padding: 10px;
+ }
+ .grid {
+  grid-template-columns: 1fr;
+  gap: 10px;
+ }
+ .image {
+  width: 100%;
+ }
 }
