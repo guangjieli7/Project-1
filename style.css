@@ -1,3 +1,15 @@
+body::before{
+ content: "";
+ background-image: url("https://images.unsplash.com/photo-1567306226416-28f0efdc88ce");
+ background-position: center;
+ background-size: cover;
+ inset: 0;
+ position: fixed;
+ z-index: -1;
+ pointer-events: none;
+ opacity: 0.5;
+}
+
 .navbar{
  display: flex;
  background-color: #c10000;
@@ -6,6 +18,7 @@
  width: 50%;
  padding: 10px;
  margin: auto;
+ justify-content: center;
 }
 .navbar ul{
  display: flex;
@@ -22,6 +35,24 @@
  color: #000;
 }
 nav a.active {
-  color: #333333;
-  pointer-events: none;
+ color: #333333;
+ pointer-events: none;
+}
+
+.image{
+ width: 90%;
+ aspect-ratio: 1/1;
+ object-position: center;
+ object-fit: cover;
+}
+
+.grid{
+ display: grid;
+ grid-template-columns: 30% 30%;
+ gap: 20%;
+ padding: 10%;
+ justify-content: center;
+}
+.grid img{
+ border: 1px solid #000;
 }
