@@ -29,7 +29,7 @@ const tabImages = {
   3: "https://images.unsplash.com/photo-1534337438738-a4fd3eab3930",
   4: "https://images.unsplash.com/photo-1720163194356-4927e1dfb53d"
  },
- slice: {
+ sliced: {
   1: "https://images.unsplash.com/photo-1679065103706-fd39ca1419a5",
   2: "https://images.unsplash.com/photo-1590005354167-6da97870c757",
   3: "https://images.unsplash.com/photo-1515846793739-9528018713bc",
